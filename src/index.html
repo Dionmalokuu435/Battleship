@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battleship</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .boards {
+      display: flex;
+      gap: 40px;
+      margin-top: 20px;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(10, 30px);
+      grid-template-rows: repeat(10, 30px);
+      gap: 2px;
+    }
+
+    .cell {
+      width: 30px;
+      height: 30px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+    }
+
+    .ship {
+      background-color: gray;
+    }
+
+    .hit {
+      background-color: red;
+    }
+
+    .miss {
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Battleship</h1>
+  <p id="status">Loja filloi</p>
+
+  <div class="boards">
+    <div>
+      <h2>Board yt</h2>
+      <div id="player-board"></div>
+    </div>
+
+    <div>
+      <h2>Board i kompjuterit</h2>
+      <div id="enemy-board"></div>
+    </div>
+  </div>
+
+  <script src="./src/index.js"></script>
+</body>
+</html>
